@@ -399,11 +399,6 @@
             "name": "Eight Green",
             "color": "green",
             "value": 8
-        },
-        {
-            "name": "Two Green",
-            "color": "green",
-            "value": 2
         }
     ],
     "player_hand": [
@@ -418,11 +413,6 @@
             "value": 9
         },
         {
-            "name": "Seven Yellow",
-            "color": "yellow",
-            "value": 7
-        },
-        {
             "name": "Eight Blue",
             "color": "blue",
             "value": 8
@@ -431,11 +421,6 @@
             "name": "Six Blue",
             "color": "blue",
             "value": 6
-        },
-        {
-            "name": "Skip Green",
-            "color": "green",
-            "value": "Skip"
         }
     ],
     "computer_hand": [
@@ -443,11 +428,6 @@
             "name": "Five Red",
             "color": "red",
             "value": 5
-        },
-        {
-            "name": "Two Yellow",
-            "color": "yellow",
-            "value": 2
         },
         {
             "name": "Skip Blue",
@@ -463,11 +443,6 @@
             "name": "Three Red",
             "color": "red",
             "value": 3
-        },
-        {
-            "name": "Four Yellow",
-            "color": "yellow",
-            "value": 4
         }
     ],
     "discard_pile": [
@@ -484,6 +459,31 @@
         {
             "name": "Four Green",
             "color": "green",
+            "value": 4
+        },
+        {
+            "name": "Skip Green",
+            "color": "green",
+            "value": "Skip"
+        },
+        {
+            "name": "Two Green",
+            "color": "green",
+            "value": 2
+        },
+        {
+            "name": "Two Yellow",
+            "color": "yellow",
+            "value": 2
+        },
+        {
+            "name": "Seven Yellow",
+            "color": "yellow",
+            "value": 7
+        },
+        {
+            "name": "Four Yellow",
+            "color": "yellow",
             "value": 4
         }
     ],

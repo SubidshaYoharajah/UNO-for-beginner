@@ -138,6 +138,8 @@ def main():
                 print(f"Could not load the game: {error}")
                 continue
 
+            if saved_game is not None:
+                start_game(saved_game)
         elif choice == "3":
             game_statistics.show_statistics()
 
