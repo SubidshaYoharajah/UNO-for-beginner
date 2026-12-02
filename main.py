@@ -1,3 +1,5 @@
+from copy import deepcopy
+from pathlib import Path
 
 import cards
 import logic
@@ -31,11 +33,20 @@ player_name = "Human"
 computer_name = "Computer"
 
 
+def try_save_game(game):
+    try:
+        save_load.save_game(game)
+    except OSError as error:
+        print(f"Could not save the game: {error}")
+        return False
+    return True
+    
 
 # Start a new game
-def start_game():
+def start_game(game=None):
     print("Players:", player_name, "and", computer_name)
-    game = deck.new_game()
+    if game is None:
+        game = deck.new_game()
 
     while True:
         # Stop the game if a winner is detected
@@ -44,7 +55,32 @@ def start_game():
 
         # Human turn
         if game["current_player"] == "human":
-            played_card = human_turn.human_turn(game)
+            try:
+                command = input ("Press Enter to play, S to save, or Q to save and quit: ").strip().lower()
+            except (EOFError, KeyboardInterrupt):
+                try_save_game(game)
+                raise
+
+            if command == "s":
+                if try_save_game(game):
+                    has_save = True
+                continue
+
+            if command == "q":
+                if try_save_game(game):
+                    return
+                continue
+
+            if command:
+                print("Please press Enter or type S or Q.")
+                continue
+            # Save the start of the turn if a card or color prompt is interrupted.
+            game_before_turn = deepcopy(game)
+            try:
+                played_card = human_turn.human_turn(game)
+            except (EOFError, KeyboardInterrupt):
+                try_save_game(game_before_turn)
+                raise
 
             # Check if the human wins
             if logic.check_winner(game["player_hand"]):
@@ -96,7 +132,11 @@ def main():
             start_game()
 
         elif choice == "2":
-            print("Load game is not available yet.")
+            try:
+                saved_game = save_load.load_game()
+            except (OSError, ValueError) as error:
+                print(f"Could not load the game: {error}")
+                continue
 
         elif choice == "3":
             game_statistics.show_statistics()
