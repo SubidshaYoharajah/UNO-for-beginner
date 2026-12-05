@@ -66,6 +66,7 @@ def start_game(game=None):
                     has_save = True
                 continue
 
+            # Return to the menu only if the save succeeds. If it fails, let the player try again.
             if command == "q":
                 if try_save_game(game):
                     return
@@ -74,7 +75,8 @@ def start_game(game=None):
             if command:
                 print("Please press Enter or type S or Q.")
                 continue
-            # Save the start of the turn if a card or color prompt is interrupted.
+            
+            # Copy the game state before the turn so an interruption can save it before any moves were made.
             game_before_turn = deepcopy(game)
             try:
                 played_card = human_turn.human_turn(game)
