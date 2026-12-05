@@ -9,6 +9,7 @@ def choose_computer_color(computer_hand):
     for card in computer_hand:
         hand_colors.append(card["color"])
 
+# Start with red as the default. Switch only when another color appears more often.
     best_color = "red"
     for color in cards.colors[:4]:
         if hand_colors.count(color) > hand_colors.count(best_color):
@@ -30,6 +31,7 @@ def computer_turn(game):
         if logic.is_valid_play(card, top_card):
             playable_cards.append(card)
 
+# If no card can be played, try to draw one. Pass the turn if drawing or playing it is impossible.
     if len(playable_cards) == 0:
         if len(game["deck"]) == 0:
             deck.refill_deck(game)
@@ -52,8 +54,10 @@ def computer_turn(game):
 
     chosen_card = random.choice(playable_cards)
     computer_hand.remove(chosen_card)
+    # Copy the card so setting a Wild's active color only changes the card placed on the discard pile.
     played_card = chosen_card.copy()
 
+    # Choose the color that appears most often in the computer's remaining hand.
     if played_card["value"] == "Wild":
         played_card["color"] = choose_computer_color(computer_hand)
 
@@ -72,6 +76,7 @@ def computer_turn(game):
             break
         game["player_hand"].append(game["deck"].pop())
 
+# When the human skips a turn, leave the computer as the current player.
     if skip_turn:
         print("Human skips their turn")
     else:
