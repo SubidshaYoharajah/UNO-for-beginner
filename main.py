@@ -75,7 +75,7 @@ def start_game(game=None):
             if command:
                 print("Please press Enter or type S or Q.")
                 continue
-            
+
             # Copy the game state before the turn so an interruption can save it before any moves were made.
             game_before_turn = deepcopy(game)
             try:
@@ -142,6 +142,7 @@ def main():
 
             if saved_game is not None:
                 start_game(saved_game)
+                
         elif choice == "3":
             game_statistics.show_statistics()
 
