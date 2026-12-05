@@ -1,39 +1,14 @@
 {
     "deck": [
         {
-            "name": "Skip Green",
-            "color": "green",
-            "value": "Skip"
-        },
-        {
-            "name": "Three Green",
-            "color": "green",
-            "value": 3
+            "name": "Two Red",
+            "color": "red",
+            "value": 2
         },
         {
             "name": "Nine Blue",
             "color": "blue",
             "value": 9
-        },
-        {
-            "name": "Three Blue",
-            "color": "blue",
-            "value": 3
-        },
-        {
-            "name": "Two Blue",
-            "color": "blue",
-            "value": 2
-        },
-        {
-            "name": "Eight Red",
-            "color": "red",
-            "value": 8
-        },
-        {
-            "name": "Three Yellow",
-            "color": "yellow",
-            "value": 3
         },
         {
             "name": "Five Red",
@@ -41,39 +16,14 @@
             "value": 5
         },
         {
-            "name": "Six Blue",
-            "color": "blue",
-            "value": 6
-        },
-        {
-            "name": "Draw Two Green",
-            "color": "green",
-            "value": "+2"
-        },
-        {
-            "name": "Nine Blue",
-            "color": "blue",
-            "value": 9
-        },
-        {
-            "name": "Skip Blue",
-            "color": "blue",
+            "name": "Skip Yellow",
+            "color": "yellow",
             "value": "Skip"
         },
         {
-            "name": "Two Blue",
-            "color": "blue",
-            "value": 2
-        },
-        {
-            "name": "Eight Red",
-            "color": "red",
-            "value": 8
-        },
-        {
-            "name": "Skip Red",
-            "color": "red",
-            "value": "Skip"
+            "name": "Three Yellow",
+            "color": "yellow",
+            "value": 3
         },
         {
             "name": "Three Red",
@@ -81,44 +31,14 @@
             "value": 3
         },
         {
-            "name": "Nine Yellow",
-            "color": "yellow",
+            "name": "Two Green",
+            "color": "green",
+            "value": 2
+        },
+        {
+            "name": "Nine Red",
+            "color": "red",
             "value": 9
-        },
-        {
-            "name": "Four Green",
-            "color": "green",
-            "value": 4
-        },
-        {
-            "name": "Five Blue",
-            "color": "blue",
-            "value": 5
-        },
-        {
-            "name": "Skip Green",
-            "color": "green",
-            "value": "Skip"
-        },
-        {
-            "name": "Draw Two Red",
-            "color": "red",
-            "value": "+2"
-        },
-        {
-            "name": "Six Green",
-            "color": "green",
-            "value": 6
-        },
-        {
-            "name": "Wild",
-            "color": "black",
-            "value": "Wild"
-        },
-        {
-            "name": "One Red",
-            "color": "red",
-            "value": 1
         },
         {
             "name": "Six Yellow",
@@ -126,113 +46,18 @@
             "value": 6
         },
         {
-            "name": "Skip Red",
-            "color": "red",
-            "value": "Skip"
-        },
-        {
-            "name": "Seven Yellow",
-            "color": "yellow",
-            "value": 7
-        },
-        {
-            "name": "Six Red",
-            "color": "red",
-            "value": 6
-        },
-        {
-            "name": "Two Red",
-            "color": "red",
-            "value": 2
-        },
-        {
-            "name": "Seven Blue",
-            "color": "blue",
-            "value": 7
-        },
-        {
-            "name": "One Yellow",
-            "color": "yellow",
-            "value": 1
-        },
-        {
-            "name": "Five Yellow",
-            "color": "yellow",
-            "value": 5
-        },
-        {
-            "name": "Six Red",
-            "color": "red",
-            "value": 6
-        },
-        {
-            "name": "Eight Yellow",
-            "color": "yellow",
-            "value": 8
-        },
-        {
-            "name": "Seven Red",
-            "color": "red",
-            "value": 7
-        },
-        {
-            "name": "Five Green",
+            "name": "Seven Green",
             "color": "green",
-            "value": 5
-        },
-        {
-            "name": "Draw Two Yellow",
-            "color": "yellow",
-            "value": "+2"
-        },
-        {
-            "name": "Four Blue",
-            "color": "blue",
-            "value": 4
-        },
-        {
-            "name": "Eight Green",
-            "color": "green",
-            "value": 8
-        },
-        {
-            "name": "Two Yellow",
-            "color": "yellow",
-            "value": 2
-        },
-        {
-            "name": "Zero Blue",
-            "color": "blue",
-            "value": 0
-        },
-        {
-            "name": "Seven Red",
-            "color": "red",
             "value": 7
         },
         {
-            "name": "One Blue",
+            "name": "Three Blue",
             "color": "blue",
-            "value": 1
+            "value": 3
         },
         {
-            "name": "Zero Green",
+            "name": "Nine Green",
             "color": "green",
-            "value": 0
-        },
-        {
-            "name": "Four Green",
-            "color": "green",
-            "value": 4
-        },
-        {
-            "name": "Seven Blue",
-            "color": "blue",
-            "value": 7
-        },
-        {
-            "name": "Nine Red",
-            "color": "red",
             "value": 9
         },
         {
@@ -241,79 +66,9 @@
             "value": 1
         },
         {
-            "name": "Five Yellow",
-            "color": "yellow",
-            "value": 5
-        },
-        {
-            "name": "Zero Yellow",
-            "color": "yellow",
-            "value": 0
-        },
-        {
-            "name": "One Blue",
-            "color": "blue",
+            "name": "One Red",
+            "color": "red",
             "value": 1
-        },
-        {
-            "name": "Four Red",
-            "color": "red",
-            "value": 4
-        },
-        {
-            "name": "Five Green",
-            "color": "green",
-            "value": 5
-        },
-        {
-            "name": "Four Blue",
-            "color": "blue",
-            "value": 4
-        },
-        {
-            "name": "Three Red",
-            "color": "red",
-            "value": 3
-        },
-        {
-            "name": "Eight Green",
-            "color": "green",
-            "value": 8
-        },
-        {
-            "name": "Draw Two Red",
-            "color": "red",
-            "value": "+2"
-        },
-        {
-            "name": "Nine Green",
-            "color": "green",
-            "value": 9
-        },
-        {
-            "name": "Five Red",
-            "color": "red",
-            "value": 5
-        },
-        {
-            "name": "Three Blue",
-            "color": "blue",
-            "value": 3
-        },
-        {
-            "name": "Seven Yellow",
-            "color": "yellow",
-            "value": 7
-        },
-        {
-            "name": "Eight Blue",
-            "color": "blue",
-            "value": 8
-        },
-        {
-            "name": "Skip Yellow",
-            "color": "yellow",
-            "value": "Skip"
         },
         {
             "name": "Two Green",
@@ -321,24 +76,79 @@
             "value": 2
         },
         {
-            "name": "Zero Red",
-            "color": "red",
-            "value": 0
+            "name": "Three Blue",
+            "color": "blue",
+            "value": 3
         },
         {
-            "name": "Draw Two Green",
-            "color": "green",
+            "name": "Draw Two Yellow",
+            "color": "yellow",
             "value": "+2"
         },
         {
-            "name": "Seven Green",
+            "name": "Four Blue",
+            "color": "blue",
+            "value": 4
+        },
+        {
+            "name": "One Yellow",
+            "color": "yellow",
+            "value": 1
+        },
+        {
+            "name": "Three Green",
             "color": "green",
+            "value": 3
+        },
+        {
+            "name": "Five Red",
+            "color": "red",
+            "value": 5
+        },
+        {
+            "name": "Seven Yellow",
+            "color": "yellow",
             "value": 7
         },
         {
-            "name": "Skip Blue",
-            "color": "blue",
+            "name": "One Green",
+            "color": "green",
+            "value": 1
+        },
+        {
+            "name": "Skip Green",
+            "color": "green",
             "value": "Skip"
+        },
+        {
+            "name": "Four Green",
+            "color": "green",
+            "value": 4
+        },
+        {
+            "name": "Five Yellow",
+            "color": "yellow",
+            "value": 5
+        },
+        {
+            "name": "Six Red",
+            "color": "red",
+            "value": 6
+        },
+        {
+            "name": "Seven Blue",
+            "color": "blue",
+            "value": 7
+        },
+        {
+            "name": "Four Green",
+            "color": "green",
+            "value": 4
+        },
+        {
+            "name": "Six Green",
+            "color": "green",
+            "value": 6
         },
         {
             "name": "One Yellow",
@@ -351,24 +161,44 @@
             "value": 2
         },
         {
-            "name": "Eight Yellow",
-            "color": "yellow",
-            "value": 8
+            "name": "Seven Red",
+            "color": "red",
+            "value": 7
         },
         {
-            "name": "Eight Blue",
+            "name": "One Blue",
             "color": "blue",
+            "value": 1
+        },
+        {
+            "name": "Four Red",
+            "color": "red",
+            "value": 4
+        },
+        {
+            "name": "Eight Green",
+            "color": "green",
             "value": 8
         },
         {
-            "name": "Draw Two Yellow",
-            "color": "yellow",
+            "name": "Draw Two Blue",
+            "color": "blue",
             "value": "+2"
         },
         {
-            "name": "Four Yellow",
-            "color": "yellow",
-            "value": 4
+            "name": "Zero Red",
+            "color": "red",
+            "value": 0
+        },
+        {
+            "name": "Skip Blue",
+            "color": "blue",
+            "value": "Skip"
+        },
+        {
+            "name": "Zero Green",
+            "color": "green",
+            "value": 0
         },
         {
             "name": "Wild",
@@ -376,21 +206,236 @@
             "value": "Wild"
         },
         {
+            "name": "Two Red",
+            "color": "red",
+            "value": 2
+        },
+        {
+            "name": "Draw Two Green",
+            "color": "green",
+            "value": "+2"
+        },
+        {
+            "name": "Eight Yellow",
+            "color": "yellow",
+            "value": 8
+        },
+        {
+            "name": "Two Blue",
+            "color": "blue",
+            "value": 2
+        },
+        {
+            "name": "Wild",
+            "color": "black",
+            "value": "Wild"
+        },
+        {
+            "name": "Nine Blue",
+            "color": "blue",
+            "value": 9
+        },
+        {
+            "name": "Skip Blue",
+            "color": "blue",
+            "value": "Skip"
+        },
+        {
+            "name": "Seven Yellow",
+            "color": "yellow",
+            "value": 7
+        },
+        {
+            "name": "Draw Two Green",
+            "color": "green",
+            "value": "+2"
+        },
+        {
+            "name": "Draw Two Yellow",
+            "color": "yellow",
+            "value": "+2"
+        },
+        {
+            "name": "Draw Two Red",
+            "color": "red",
+            "value": "+2"
+        },
+        {
+            "name": "Seven Green",
+            "color": "green",
+            "value": 7
+        },
+        {
+            "name": "Seven Blue",
+            "color": "blue",
+            "value": 7
+        },
+        {
+            "name": "Five Yellow",
+            "color": "yellow",
+            "value": 5
+        },
+        {
+            "name": "Five Blue",
+            "color": "blue",
+            "value": 5
+        },
+        {
+            "name": "Six Red",
+            "color": "red",
+            "value": 6
+        },
+        {
+            "name": "Skip Yellow",
+            "color": "yellow",
+            "value": "Skip"
+        },
+        {
+            "name": "Five Green",
+            "color": "green",
+            "value": 5
+        },
+        {
+            "name": "Skip Green",
+            "color": "green",
+            "value": "Skip"
+        },
+        {
+            "name": "Nine Yellow",
+            "color": "yellow",
+            "value": 9
+        },
+        {
+            "name": "Nine Yellow",
+            "color": "yellow",
+            "value": 9
+        },
+        {
+            "name": "Eight Green",
+            "color": "green",
+            "value": 8
+        },
+        {
+            "name": "Three Green",
+            "color": "green",
+            "value": 3
+        },
+        {
             "name": "Draw Two Blue",
             "color": "blue",
             "value": "+2"
+        },
+        {
+            "name": "Eight Blue",
+            "color": "blue",
+            "value": 8
+        },
+        {
+            "name": "Draw Two Red",
+            "color": "red",
+            "value": "+2"
+        },
+        {
+            "name": "Five Green",
+            "color": "green",
+            "value": 5
+        },
+        {
+            "name": "Two Yellow",
+            "color": "yellow",
+            "value": 2
+        },
+        {
+            "name": "Nine Red",
+            "color": "red",
+            "value": 9
+        },
+        {
+            "name": "Four Yellow",
+            "color": "yellow",
+            "value": 4
+        },
+        {
+            "name": "Six Green",
+            "color": "green",
+            "value": 6
+        },
+        {
+            "name": "Eight Red",
+            "color": "red",
+            "value": 8
+        },
+        {
+            "name": "Wild",
+            "color": "black",
+            "value": "Wild"
+        },
+        {
+            "name": "Zero Yellow",
+            "color": "yellow",
+            "value": 0
+        },
+        {
+            "name": "Four Yellow",
+            "color": "yellow",
+            "value": 4
+        },
+        {
+            "name": "Six Yellow",
+            "color": "yellow",
+            "value": 6
+        },
+        {
+            "name": "Three Yellow",
+            "color": "yellow",
+            "value": 3
+        },
+        {
+            "name": "Five Blue",
+            "color": "blue",
+            "value": 5
+        },
+        {
+            "name": "Eight Yellow",
+            "color": "yellow",
+            "value": 8
+        },
+        {
+            "name": "Skip Red",
+            "color": "red",
+            "value": "Skip"
         }
     ],
     "player_hand": [
         {
-            "name": "Six Blue",
-            "color": "blue",
-            "value": 6
-        },
-        {
             "name": "Four Red",
             "color": "red",
             "value": 4
+        },
+        {
+            "name": "Four Blue",
+            "color": "blue",
+            "value": 4
+        },
+        {
+            "name": "One Blue",
+            "color": "blue",
+            "value": 1
+        },
+        {
+            "name": "Skip Red",
+            "color": "red",
+            "value": "Skip"
+        },
+        {
+            "name": "Eight Blue",
+            "color": "blue",
+            "value": 8
+        },
+        {
+            "name": "Six Blue",
+            "color": "blue",
+            "value": 6
         },
         {
             "name": "One Red",
@@ -400,71 +445,24 @@
     ],
     "computer_hand": [
         {
-            "name": "One Green",
-            "color": "green",
-            "value": 1
-        },
-        {
-            "name": "Draw Two Blue",
-            "color": "blue",
-            "value": "+2"
-        },
-        {
-            "name": "Three Green",
-            "color": "green",
+            "name": "Three Red",
+            "color": "red",
             "value": 3
         },
         {
-            "name": "Five Blue",
+            "name": "Six Blue",
             "color": "blue",
-            "value": 5
-        },
-        {
-            "name": "Six Green",
-            "color": "green",
-            "value": 6
-        }
-    ],
-    "discard_pile": [
-        {
-            "name": "Three Yellow",
-            "color": "yellow",
-            "value": 3
-        },
-        {
-            "name": "Six Yellow",
-            "color": "yellow",
             "value": 6
         },
         {
-            "name": "Skip Yellow",
-            "color": "yellow",
-            "value": "Skip"
+            "name": "Eight Red",
+            "color": "red",
+            "value": 8
         },
         {
-            "name": "Wild",
-            "color": "green",
-            "value": "Wild"
-        },
-        {
-            "name": "Seven Green",
-            "color": "green",
+            "name": "Seven Red",
+            "color": "red",
             "value": 7
-        },
-        {
-            "name": "Wild",
-            "color": "yellow",
-            "value": "Wild"
-        },
-        {
-            "name": "Four Yellow",
-            "color": "yellow",
-            "value": 4
-        },
-        {
-            "name": "Nine Yellow",
-            "color": "yellow",
-            "value": 9
         },
         {
             "name": "Nine Green",
@@ -472,19 +470,21 @@
             "value": 9
         },
         {
-            "name": "Nine Red",
-            "color": "red",
-            "value": 9
-        },
-        {
-            "name": "Two Red",
-            "color": "red",
+            "name": "Two Blue",
+            "color": "blue",
             "value": 2
         },
         {
-            "name": "Two Green",
-            "color": "green",
-            "value": 2
+            "name": "Wild",
+            "color": "black",
+            "value": "Wild"
+        }
+    ],
+    "discard_pile": [
+        {
+            "name": "Zero Blue",
+            "color": "blue",
+            "value": 0
         }
     ],
     "current_player": "human"
